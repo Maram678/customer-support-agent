@@ -115,3 +115,7 @@ tests/
 - Customer authentication with per-customer access
 - Hand-off to a human agent
 - Persistent conversations and request tracing
+
+## Licence
+
+Released under the [MIT License](LICENSE).
