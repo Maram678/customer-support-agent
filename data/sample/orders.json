@@ -1,0 +1,20 @@
+{
+  "ORD001": {
+    "customer_id": "C001",
+    "product": "Laptop",
+    "status": "Shipped",
+    "estimated_delivery": "September 20, 2026"
+  },
+  "ORD002": {
+    "customer_id": "C002",
+    "product": "Headphones",
+    "status": "Processing",
+    "estimated_delivery": "September 23, 2026"
+  },
+  "ORD003": {
+    "customer_id": "C001",
+    "product": "Keyboard",
+    "status": "Delivered",
+    "estimated_delivery": "September 15, 2026"
+  }
+}

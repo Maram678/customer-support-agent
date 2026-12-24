@@ -1,0 +1,22 @@
+{
+  "retrieval": [
+    {"question": "How long do I have to ask for my money back?", "source": "refund_policy.txt"},
+    {"question": "When will the refund reach my bank account?", "source": "refund_policy.txt"},
+    {"question": "Can I send back a product I have already used?", "source": "return_policy.txt"},
+    {"question": "Do I need the original packaging to send an item back?", "source": "return_policy.txt"},
+    {"question": "How fast is express delivery?", "source": "shipping_policy.txt"},
+    {"question": "My parcel is late because of the holidays, is that normal?", "source": "shipping_policy.txt"},
+    {"question": "Is accidental damage covered?", "source": "warranty_policy.txt"},
+    {"question": "How long are manufacturing defects covered?", "source": "warranty_policy.txt"}
+  ],
+  "tools": [
+    {"question": "What is the status of order ORD001?", "expected": ["get_order_status"]},
+    {"question": "Where is my order ORD002?", "expected": ["get_order_status"]},
+    {"question": "Which membership does customer C001 have?", "expected": ["get_customer_info"]},
+    {"question": "What does the warranty cover?", "expected": ["search_knowledge_base"]},
+    {"question": "How long does standard shipping take?", "expected": ["search_knowledge_base"]},
+    {"question": "I am C002. My headphones are broken, please open a ticket.", "expected": ["create_ticket"]},
+    {"question": "Hello!", "expected": []},
+    {"question": "Where is my order?", "expected": []}
+  ]
+}
