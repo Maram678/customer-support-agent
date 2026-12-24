@@ -1,0 +1,4 @@
+{
+  "C001": {"name": "Ahmed", "email": "ahmed@example.com", "membership": "Premium"},
+  "C002": {"name": "Sara", "email": "sara@example.com", "membership": "Basic"}
+}
