@@ -1,0 +1,166 @@
+{
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "k": 3,
+  "cases": 8,
+  "indexed_chunks": 4,
+  "summary": {
+    "hit@1": 1.0,
+    "mrr": 1.0,
+    "hit@2": 1.0,
+    "hit@3": 1.0
+  },
+  "per_case": [
+    {
+      "question": "How long do I have to ask for my money back?",
+      "expected_source": "refund_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.38069605827331543
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.5126878619194031
+        },
+        {
+          "source": "shipping_policy.txt",
+          "distance": 0.7856248617172241
+        }
+      ]
+    },
+    {
+      "question": "When will the refund reach my bank account?",
+      "expected_source": "refund_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.4077523350715637
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.6087468862533569
+        },
+        {
+          "source": "shipping_policy.txt",
+          "distance": 0.7994690537452698
+        }
+      ]
+    },
+    {
+      "question": "Can I send back a product I have already used?",
+      "expected_source": "return_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "return_policy.txt",
+          "distance": 0.4731118679046631
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.6152570247650146
+        },
+        {
+          "source": "warranty_policy.txt",
+          "distance": 0.8012521862983704
+        }
+      ]
+    },
+    {
+      "question": "Do I need the original packaging to send an item back?",
+      "expected_source": "return_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "return_policy.txt",
+          "distance": 0.47782039642333984
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.6411468386650085
+        },
+        {
+          "source": "shipping_policy.txt",
+          "distance": 0.7980766892433167
+        }
+      ]
+    },
+    {
+      "question": "How fast is express delivery?",
+      "expected_source": "shipping_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "shipping_policy.txt",
+          "distance": 0.30414077639579773
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.7461526393890381
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.8056648969650269
+        }
+      ]
+    },
+    {
+      "question": "My parcel is late because of the holidays, is that normal?",
+      "expected_source": "shipping_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "shipping_policy.txt",
+          "distance": 0.6086999177932739
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.7716337442398071
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.7913471460342407
+        }
+      ]
+    },
+    {
+      "question": "Is accidental damage covered?",
+      "expected_source": "warranty_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "warranty_policy.txt",
+          "distance": 0.6201879978179932
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.9434167742729187
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.9616411924362183
+        }
+      ]
+    },
+    {
+      "question": "How long are manufacturing defects covered?",
+      "expected_source": "warranty_policy.txt",
+      "rank": 1,
+      "retrieved": [
+        {
+          "source": "warranty_policy.txt",
+          "distance": 0.42312443256378174
+        },
+        {
+          "source": "refund_policy.txt",
+          "distance": 0.7196335792541504
+        },
+        {
+          "source": "return_policy.txt",
+          "distance": 0.7214343547821045
+        }
+      ]
+    }
+  ]
+}

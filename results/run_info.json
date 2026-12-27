@@ -1,0 +1,80 @@
+{
+  "run_date_utc": "2026-12-27T15:59:30+00:00",
+  "where": "Kaggle CPU kernel maramkhalid67/pf-csa-retrieval-eval",
+  "branch": "results-update",
+  "commit": "8939f01780b8f24e366aa2c949c0a0e93ac2d49e",
+  "commands": [
+    "python -m app.rag.ingest",
+    "python -m evaluation.run retrieval --output retrieval.json"
+  ],
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "cpu": "CPU(s):                                  4\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "cuda_available": false,
+  "packages": [
+    "chromadb==1.5.9",
+    "langchain-chroma==1.2.0",
+    "langchain-core==1.9.7",
+    "langchain-huggingface==1.3.0",
+    "langchain-text-splitters==1.2.0",
+    "sentence-transformers==6.3.0",
+    "transformers==5.20.2"
+  ],
+  "wall_seconds": 124.2,
+  "steps": [
+    {
+      "cmd": "git clone -b results-update https://github.com/Maram678/customer-support-agent /kaggle/tmp_repo",
+      "returncode": 0,
+      "seconds": 0.9,
+      "stdout_tail": ""
+    },
+    {
+      "cmd": "git rev-parse HEAD",
+      "returncode": 0,
+      "seconds": 0.0,
+      "stdout_tail": "8939f01780b8f24e366aa2c949c0a0e93ac2d49e\n"
+    },
+    {
+      "cmd": "pip install -q -r requirements-dev.txt",
+      "returncode": 0,
+      "seconds": 33.6,
+      "stdout_tail": ""
+    },
+    {
+      "cmd": "python -m pytest -q",
+      "returncode": 0,
+      "seconds": 16.6,
+      "stdout_tail": "................                                                         [100%]\n16 passed in 5.85s\n"
+    },
+    {
+      "cmd": "ruff check .",
+      "returncode": 0,
+      "seconds": 0.0,
+      "stdout_tail": "All checks passed!\n"
+    },
+    {
+      "cmd": "python -m app.rag.ingest",
+      "returncode": 0,
+      "seconds": 51.6,
+      "stdout_tail": "Indexed 4 documents as 4 chunks.\n"
+    },
+    {
+      "cmd": "python -m evaluation.run retrieval --output /kaggle/working/retrieval.json",
+      "returncode": 0,
+      "seconds": 18.6,
+      "stdout_tail": "{'hit@1': 1.0, 'mrr': 1.0}\nWrote /kaggle/working/retrieval.json\n"
+    },
+    {
+      "cmd": "pip freeze | grep -iE '^(torch|sentence-transformers|transformers|chromadb|langchain-chroma|langchain-huggingface|langchain-core|langchain-text-splitters)=='",
+      "returncode": 0,
+      "seconds": 1.2,
+      "stdout_tail": "chromadb==1.5.9\nlangchain-chroma==1.2.0\nlangchain-core==1.9.7\nlangchain-huggingface==1.3.0\nlangchain-text-splitters==1.2.0\nsentence-transformers==6.3.0\ntransformers==5.20.2\n"
+    },
+    {
+      "cmd": "lscpu | grep -E 'Model name|^CPU\\(s\\)'",
+      "returncode": 0,
+      "seconds": 0.0,
+      "stdout_tail": "CPU(s):                                  4\nModel name:                              Intel(R) Xeon(R) CPU @ 2.20GHz\n"
+    }
+  ]
+}
